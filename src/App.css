@@ -1,0 +1,51 @@
+ /* src/index.css
+@import "tailwindcss";
+
+.container {
+ background-color: black;
+ width: 100%;
+ overflow-x: hidden;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ height: 100vh;
+}
+.mainItem{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #133040;
+}
+.inputSection{
+  width: 400px;
+  border: 2px solid red;
+  background-color: white;
+}
+.outputSection{
+  width: 400px;
+  border: 2px solid red;
+  background-color: hsl(202, 55%, 16%);
+  color: white;
+}
+.topic{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.mortage-amt .inputs{
+  width: 100%;
+   border: 2px solid red;
+   display: flex;
+   justify-content: space-between;
+   background-color: hsl(202, 86%, 94%);
+
+}
+.mortage-amt .inputs input{
+  width: 90%;
+  height: 20px;
+  background-color: white;
+  font-size: 20px;
+  text-align: center;
+  border: none;
+  outline: none;
+} */
